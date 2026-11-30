@@ -7,11 +7,30 @@
     <meta name="description"
         content="Portfólio de Mateus Jairan — Automação, Engenharia de Dados, BI e modelos de previsão.">
     <title>Mateus Jairan - Automação, Dados & BI</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Open Graph / compartilhamento -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mateus Jairan — Automação, Dados & BI">
+    <meta property="og:description"
+        content="Pipelines, scrapers, datalakes e dashboards — do dado bruto à decisão.">
+    <meta property="og:image" content="https://mateusjairan.github.io/portifolio-jairan/perfil.jpeg">
+    <meta property="og:url" content="https://mateusjairan.github.io/portifolio-jairan/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mateus Jairan — Automação, Dados & BI">
+    <meta name="twitter:description"
+        content="Pipelines, scrapers, datalakes e dashboards — do dado bruto à decisão.">
+    <meta name="twitter:image" content="https://mateusjairan.github.io/portifolio-jairan/perfil.jpeg">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900&display=swap"
         rel="stylesheet">
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@1.84.0/dist/umd/lucide.min.js"
+        integrity="sha384-6NAjx1VWrMhUhA82BDBOEYSSoXeo3mEmdrb2DRLz1ZDbqxH0zDd1rdsrBWQ60Xme"
+        crossorigin="anonymous"></script>
     <script>document.documentElement.classList.add('has-js');</script>
     <style>
         :root {
@@ -130,7 +149,7 @@
         <div class="max-w-2xl mx-auto text-center">
             <div
                 class="w-24 h-24 border-2 border-stone-800 flex items-center justify-center mx-auto mb-8 rounded-full bg-stone-200 overflow-hidden">
-                <img src="WhatsApp Image 2026-02-13 at 13.58.34.jpeg" alt="Foto de perfil"
+                <img src="perfil.jpeg" alt="Mateus Jairan" width="384" height="512"
                     class="w-full h-full object-cover">
             </div>
 
@@ -154,7 +173,7 @@
                 <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit / Dash</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">Web Scraping</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">Machine Learning</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">React</span>
+                <span class="px-3 py-1 border border-stone-400 text-xs">Docker / CI/CD</span>
             </div>
 
             <p class="text-xs text-stone-500 ui-font mb-8">📍 Fortaleza/CE</p>
@@ -164,6 +183,56 @@
                 <span>Ver meu trabalho</span>
                 <i data-lucide="chevron-down" class="w-4 h-4 animate-bounce"></i>
             </a>
+        </div>
+    </section>
+
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="py-20 px-6 bg-white border-b-2 border-stone-300">
+        <div class="max-w-2xl mx-auto">
+            <p class="text-xs ui-font uppercase tracking-widest text-stone-500 mb-4 text-center">Sobre mim</p>
+            <h2 class="text-2xl font-bold text-center mb-2">Do dado bruto à decisão</h2>
+            <div class="h-0.5 w-12 bg-black mx-auto mb-10"></div>
+
+            <div class="space-y-5 text-stone-700 leading-relaxed">
+                <p>
+                    Sou engenheiro de dados e automação em Fortaleza/CE. Minha rotina é transformar
+                    trabalho manual em processo confiável: o que dependia de planilha e de alguém
+                    apertando botão hoje roda sozinho — coleta, valida, prevê e entrega.
+                </p>
+                <p>
+                    Trabalho no varejo farmacêutico, do ERP ao dashboard: extraio de bancos e de APIs
+                    públicas, organizo em Parquet, exponho via FastAPI e apresento em Streamlit e Dash.
+                    Cada etapa com teste, monitoramento e reconciliação.
+                </p>
+                <p>
+                    Gosto do problema concreto do negócio: prever as vendas do dia, mapear o preço da
+                    concorrência, consolidar o estoque de 38 mil produtos antes do café. Os números desta
+                    página não são maquete — são sistemas rodando em produção.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4 mt-10">
+                <div class="border border-stone-300 p-5 text-center">
+                    <i data-lucide="workflow" class="w-6 h-6 mb-2 mx-auto"></i>
+                    <h3 class="font-bold ui-font text-sm mb-1">Ponta a ponta</h3>
+                    <p class="text-stone-500 text-xs">Do dado bruto ao dashboard, sem passo manual.</p>
+                </div>
+                <div class="border border-stone-300 p-5 text-center">
+                    <i data-lucide="shield" class="w-6 h-6 mb-2 mx-auto"></i>
+                    <h3 class="font-bold ui-font text-sm mb-1">Confiável</h3>
+                    <p class="text-stone-500 text-xs">Testes e reconciliação em tudo que entrego.</p>
+                </div>
+                <div class="border border-stone-300 p-5 text-center">
+                    <i data-lucide="trending-up" class="w-6 h-6 mb-2 mx-auto"></i>
+                    <h3 class="font-bold ui-font text-sm mb-1">Orientado a impacto</h3>
+                    <p class="text-stone-500 text-xs">Cada sistema responde uma pergunta do negócio.</p>
+                </div>
+                <div class="border border-stone-300 p-5 text-center">
+                    <i data-lucide="refresh-cw" class="w-6 h-6 mb-2 mx-auto"></i>
+                    <h3 class="font-bold ui-font text-sm mb-1">Rodando 24/7</h3>
+                    <p class="text-stone-500 text-xs">Automações em produção, não demos.</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -199,6 +268,10 @@
                     <p class="text-xs text-stone-500 italic mt-1">Pricing BI · erro médio 7,71%</p>
                 </div>
             </div>
+
+            <p class="text-center text-xs text-stone-500 italic mt-6">
+                Métricas de produção, medidas em operação contínua.
+            </p>
         </div>
     </section>
 
@@ -209,6 +282,31 @@
             <h2 class="text-2xl font-bold text-center mb-12">Soluções Desenvolvidas</h2>
 
             <div class="space-y-6">
+                <!-- Projeto 0 (principal) -->
+                <a href="https://github.com/mateusjairan/curriculo/blob/main/curriculo_analista_dados.md"
+                    target="_blank" rel="noopener noreferrer"
+                    class="project-card block border border-white/20 p-6 hover:bg-white/5 transition-colors group">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 border border-white/30 flex items-center justify-center shrink-0">
+                            <i data-lucide="file-text" class="w-7 h-7"></i>
+                        </div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="font-bold ui-font text-lg">Currículo — Analista de Dados</h3>
+                                <i data-lucide="external-link"
+                                    class="arrow w-5 h-5 text-white/50 group-hover:text-white transition-colors"></i>
+                            </div>
+                            <p class="text-white/70 text-sm mb-3">Currículo versionado em Markdown, gerado por script.
+                                Versões para Analista de Dados, Engenheiro de Dados e Fullstack.</p>
+                            <div class="flex gap-2 flex-wrap">
+                                <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Analista de Dados</span>
+                                <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Python</span>
+                                <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Markdown</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
                 <!-- Projeto 1 -->
                 <a href="#projeto-ifood"
                     class="project-card block border border-white/20 p-6 hover:bg-white/5 transition-colors group">
@@ -222,7 +320,7 @@
                                 <i data-lucide="chevron-right"
                                     class="arrow w-5 h-5 text-white/50 group-hover:text-white transition-colors"></i>
                             </div>
-                            <p class="text-white/60 text-sm mb-3">Pipeline completo de vendas iFood: ERP → Parquet →
+                            <p class="text-white/70 text-sm mb-3">Pipeline completo de vendas iFood: ERP → Parquet →
                                 FastAPI → dashboard com atualização automática.</p>
                             <div class="flex gap-2 flex-wrap">
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">FastAPI</span>
@@ -247,7 +345,7 @@
                                 <i data-lucide="chevron-right"
                                     class="arrow w-5 h-5 text-white/50 group-hover:text-white transition-colors"></i>
                             </div>
-                            <p class="text-white/60 text-sm mb-3">Painel que estima quanto a rede deve vender no dia
+                            <p class="text-white/70 text-sm mb-3">Painel que estima quanto a rede deve vender no dia
                                 e se corrige ao longo do dia, conforme as vendas acontecem.</p>
                             <div class="flex gap-2 flex-wrap">
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Python</span>
@@ -272,7 +370,7 @@
                                 <i data-lucide="chevron-right"
                                     class="arrow w-5 h-5 text-white/50 group-hover:text-white transition-colors"></i>
                             </div>
-                            <p class="text-white/60 text-sm mb-3">Scraper de catálogo inteiro via GraphQL, com API de
+                            <p class="text-white/70 text-sm mb-3">Scraper de catálogo inteiro via GraphQL, com API de
                                 jobs assíncronos e exportação em Excel.</p>
                             <div class="flex gap-2 flex-wrap">
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">GraphQL</span>
@@ -296,7 +394,7 @@
                                 <i data-lucide="chevron-right"
                                     class="arrow w-5 h-5 text-white/50 group-hover:text-white transition-colors"></i>
                             </div>
-                            <p class="text-white/60 text-sm mb-3">Pipeline diário que consolida estoque, vendas e
+                            <p class="text-white/70 text-sm mb-3">Pipeline diário que consolida estoque, vendas e
                                 cadastro de 38 mil produtos, com Excel e envio automático por email.</p>
                             <div class="flex gap-2 flex-wrap">
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Python</span>
@@ -321,7 +419,7 @@
                                 <i data-lucide="chevron-right"
                                     class="arrow w-5 h-5 text-white/50 group-hover:text-white transition-colors"></i>
                             </div>
-                            <p class="text-white/60 text-sm mb-3">ETL de vendas com cross-selling, elasticidade de
+                            <p class="text-white/70 text-sm mb-3">ETL de vendas com cross-selling, elasticidade de
                                 preço, regras de associação e API de recomendações.</p>
                             <div class="flex gap-2 flex-wrap">
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Postgres</span>
@@ -400,28 +498,6 @@
         </div>
     </section>
 
-    <!-- NÚMEROS IFOOD -->
-    <section id="numeros-ifood" class="py-20 px-6 bg-stone-900 text-white border-b-2 border-stone-800">
-        <div class="max-w-2xl mx-auto text-center">
-            <h2 class="text-2xl font-bold mb-12 ui-font">Números da Operação</h2>
-
-            <div class="grid grid-cols-3 gap-8">
-                <div>
-                    <p class="text-4xl font-bold">5 min</p>
-                    <p class="text-white/60 text-sm mt-2 ui-font">Ingestão</p>
-                </div>
-                <div>
-                    <p class="text-4xl font-bold">1 min</p>
-                    <p class="text-white/60 text-sm mt-2 ui-font">Atualização</p>
-                </div>
-                <div>
-                    <p class="text-4xl font-bold">24/7</p>
-                    <p class="text-white/60 text-sm mt-2 ui-font">Operação</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- PROJETO 2: PRICING BI -->
     <section id="projeto-pricing" class="py-20 px-6 border-b-2 border-stone-300">
         <div class="max-w-2xl mx-auto">
@@ -492,32 +568,32 @@
     <section id="modelo-pricing" class="py-20 px-6 bg-stone-900 text-white border-b-2 border-stone-800">
         <div class="max-w-2xl mx-auto text-center">
             <h2 class="text-2xl font-bold mb-4 ui-font">Como funciona, em palavras simples</h2>
-            <p class="text-white/60 text-sm max-w-lg mx-auto mb-12">Sem planilhas manuais e sem termos complicados:
+            <p class="text-white/70 text-sm max-w-lg mx-auto mb-12">Sem planilhas manuais e sem termos complicados:
                 quatro ideias explicam o projeto.</p>
 
             <div class="grid grid-cols-2 gap-6 text-left">
                 <div class="border border-white/20 p-4">
                     <i data-lucide="layers" class="w-6 h-6 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Duas cabeças pensam melhor</h3>
-                    <p class="text-white/60 text-xs">Uma forma de prever estuda o histórico de vendas; a outra observa
+                    <p class="text-white/70 text-xs">Uma forma de prever estuda o histórico de vendas; a outra observa
                         os detalhes do cotidiano. A resposta final é a média das duas.</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="shield" class="w-6 h-6 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Margem de segurança</h3>
-                    <p class="text-white/60 text-xs">O painel também mostra uma faixa provável: o mínimo e o máximo que
+                    <p class="text-white/70 text-xs">O painel também mostra uma faixa provável: o mínimo e o máximo que
                         se pode esperar de vendas no dia.</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="calendar-days" class="w-6 h-6 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Datas especiais</h3>
-                    <p class="text-white/60 text-xs">Feriados, início e fim de mês e campanhas entram na conta para
+                    <p class="text-white/70 text-xs">Feriados, início e fim de mês e campanhas entram na conta para
                         evitar surpresas na previsão.</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="server-cog" class="w-6 h-6 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Nunca fica sem resposta</h3>
-                    <p class="text-white/60 text-xs">Se algo falhar, o sistema usa a última previsão salva e continua
+                    <p class="text-white/70 text-xs">Se algo falhar, o sistema usa a última previsão salva e continua
                         funcionando até se recuperar.</p>
                 </div>
             </div>
@@ -584,6 +660,8 @@
                 <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">OpenPyXL</span>
+                <span class="px-3 py-1 border border-stone-400 text-xs">98% sucesso</span>
+                <span class="px-3 py-1 border border-stone-400 text-xs">3h coleta</span>
             </div>
         </div>
     </section>
@@ -641,97 +719,36 @@
         </div>
     </section>
 
-    <!-- PARA QUEM -->
-    <section id="para-quem" class="py-20 px-6 bg-white border-b-2 border-stone-300">
-        <div class="max-w-2xl mx-auto">
-            <h2 class="text-2xl font-bold text-center mb-2">Ideal para</h2>
-            <div class="h-0.5 w-12 bg-black mx-auto mb-4"></div>
-            <p class="text-center text-stone-500 italic mb-12">Quem pode se beneficiar desta solução</p>
-
-            <div class="grid grid-cols-2 gap-6">
-                <div class="text-center p-4">
-                    <div class="w-12 h-12 border-2 border-stone-800 mx-auto mb-3 flex items-center justify-center">
-                        <i data-lucide="building-2" class="w-6 h-6"></i>
-                    </div>
-                    <h3 class="font-bold ui-font text-sm">Análise de Concorrência</h3>
-                </div>
-
-                <div class="text-center p-4">
-                    <div class="w-12 h-12 border-2 border-stone-800 mx-auto mb-3 flex items-center justify-center">
-                        <i data-lucide="shopping-cart" class="w-6 h-6"></i>
-                    </div>
-                    <h3 class="font-bold ui-font text-sm">Revendedores</h3>
-                </div>
-
-                <div class="text-center p-4">
-                    <div class="w-12 h-12 border-2 border-stone-800 mx-auto mb-3 flex items-center justify-center">
-                        <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
-                    </div>
-                    <h3 class="font-bold ui-font text-sm">Pesquisa de Mercado</h3>
-                </div>
-
-                <div class="text-center p-4">
-                    <div class="w-12 h-12 border-2 border-stone-800 mx-auto mb-3 flex items-center justify-center">
-                        <i data-lucide="piggy-bank" class="w-6 h-6"></i>
-                    </div>
-                    <h3 class="font-bold ui-font text-sm">Compras Inteligentes</h3>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- RESULTADOS/NÚMEROS DO SCRAPER -->
-    <section id="resultados" class="py-20 px-6 bg-stone-900 text-white border-b-2 border-stone-800">
-        <div class="max-w-2xl mx-auto text-center">
-            <h2 class="text-2xl font-bold mb-12 ui-font">Números do Scraper</h2>
-
-            <div class="grid grid-cols-3 gap-8">
-                <div>
-                    <p class="text-4xl font-bold">56.390</p>
-                    <p class="text-white/60 text-sm mt-2 ui-font">Produtos</p>
-                </div>
-                <div>
-                    <p class="text-4xl font-bold">98%</p>
-                    <p class="text-white/60 text-sm mt-2 ui-font">Sucesso</p>
-                </div>
-                <div>
-                    <p class="text-4xl font-bold">3h</p>
-                    <p class="text-white/60 text-sm mt-2 ui-font">Coleta</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- PROJETO 4: CONSULTA ESTOQUE SB -->
     <section id="projeto-estoque" class="py-20 px-6 bg-stone-900 text-white border-b-2 border-stone-800">
         <div class="max-w-2xl mx-auto">
             <p class="text-xs ui-font uppercase tracking-widest text-white/50 mb-4 text-center">Projeto 04</p>
             <h2 class="text-2xl font-bold text-center mb-2">Consulta Estoque SB</h2>
             <div class="h-0.5 w-12 bg-white mx-auto mb-4"></div>
-            <p class="text-center text-white/60 italic mb-12">Relatório consolidado de estoque, do ERP ao email</p>
+            <p class="text-center text-white/70 italic mb-12">Relatório consolidado de estoque, do ERP ao email</p>
 
             <div class="grid grid-cols-2 gap-6 text-left">
                 <div class="border border-white/20 p-4">
                     <i data-lucide="database" class="w-6 h-6 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Extração SQL</h3>
-                    <p class="text-white/60 text-xs">Estoque, cadastro, vendas de 30/60 dias e faceamento em uma única
+                    <p class="text-white/70 text-xs">Estoque, cadastro, vendas de 30/60 dias e faceamento em uma única
                         consulta</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="sparkles" class="w-6 h-6 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Enriquecimento semântico</h3>
-                    <p class="text-white/60 text-xs">Radar em Parquet com fallback para Excel e validações de
+                    <p class="text-white/70 text-xs">Radar em Parquet com fallback para Excel e validações de
                         qualidade</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="workflow" class="w-6 h-6 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Orquestração Prefect</h3>
-                    <p class="text-white/60 text-xs">Extract, Load, Notify e Cleanup com retries e schedule Seg–Sex</p>
+                    <p class="text-white/70 text-xs">Extract, Load, Notify e Cleanup com retries e schedule Seg–Sex</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="mail-check" class="w-6 h-6 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Entrega monitorada</h3>
-                    <p class="text-white/60 text-xs">Excel por email, manifest de execução, health check e Docker
+                    <p class="text-white/70 text-xs">Excel por email, manifest de execução, health check e Docker
                         Compose</p>
                 </div>
             </div>
@@ -816,33 +833,33 @@
         <div class="max-w-2xl mx-auto">
             <h2 class="text-2xl font-bold text-center mb-2 ui-font">Outros Trabalhos</h2>
             <div class="h-0.5 w-12 bg-white mx-auto mb-4"></div>
-            <p class="text-center text-white/60 italic mb-12">Ferramentas e automações do dia a dia</p>
+            <p class="text-center text-white/70 italic mb-12">Ferramentas e automações do dia a dia</p>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div class="border border-white/20 p-4">
                     <i data-lucide="tags" class="w-5 h-5 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Scrapers multi-marketplace</h3>
-                    <p class="text-white/60 text-xs">Drogasil, Pague Menos, Panvel, Nissei, São João, Conviva e mais</p>
+                    <p class="text-white/70 text-xs">Drogasil, Pague Menos, Panvel, Nissei, São João, Conviva e mais</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="cpu" class="w-5 h-5 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Automação de retaguarda</h3>
-                    <p class="text-white/60 text-xs">Cadastro e remarcação de preços em lote com pyautogui</p>
+                    <p class="text-white/70 text-xs">Cadastro e remarcação de preços em lote com pyautogui</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="file-stack" class="w-5 h-5 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Relatório Operacional</h3>
-                    <p class="text-white/60 text-xs">Gerador web de relatórios com importação de planilhas e ExcelJS</p>
+                    <p class="text-white/70 text-xs">Gerador web de relatórios com importação de planilhas e ExcelJS</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="alert-triangle" class="w-5 h-5 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Identificador de anomalias</h3>
-                    <p class="text-white/60 text-xs">Extração SQL + Pandas para auditoria de custos de compra</p>
+                    <p class="text-white/70 text-xs">Extração SQL + Pandas para auditoria de custos de compra</p>
                 </div>
                 <div class="border border-white/20 p-4">
                     <i data-lucide="file-search" class="w-5 h-5 mb-2"></i>
                     <h3 class="font-bold ui-font text-sm mb-1">Buscador de códigos</h3>
-                    <p class="text-white/60 text-xs">Leitura de PDFs, cruzamento de princípios ativos e geração de SQL</p>
+                    <p class="text-white/70 text-xs">Leitura de PDFs, cruzamento de princípios ativos e geração de SQL</p>
                 </div>
             </div>
         </div>
@@ -854,46 +871,22 @@
             <h2 class="text-2xl font-bold text-center mb-2">Habilidades Técnicas</h2>
             <div class="h-0.5 w-12 bg-black mx-auto mb-12"></div>
 
-            <div class="space-y-6 max-w-md mx-auto">
-                <div>
-                    <div class="flex justify-between mb-1 ui-font text-sm font-bold">
-                        <span>Python (Automação)</span><span>95%</span>
-                    </div>
-                    <div class="w-full bg-stone-300 h-3 border border-stone-400">
-                        <div class="bg-black h-full" style="width: 95%"></div>
-                    </div>
+            <div class="space-y-4 max-w-md mx-auto text-left">
+                <div class="border border-stone-300 p-4">
+                    <h3 class="ui-font font-bold text-sm mb-2">Engenharia de dados</h3>
+                    <p class="text-stone-600 text-sm">Python, SQL / PostgreSQL, Parquet, DuckDB, Prefect, ETL, Docker</p>
                 </div>
-                <div>
-                    <div class="flex justify-between mb-1 ui-font text-sm font-bold">
-                        <span>Web Scraping & APIs</span><span>92%</span>
-                    </div>
-                    <div class="w-full bg-stone-300 h-3 border border-stone-400">
-                        <div class="bg-black h-full" style="width: 92%"></div>
-                    </div>
+                <div class="border border-stone-300 p-4">
+                    <h3 class="ui-font font-bold text-sm mb-2">Automação &amp; scraping</h3>
+                    <p class="text-stone-600 text-sm">Web scraping, GraphQL, FastAPI, anti-bot, pyautogui</p>
                 </div>
-                <div>
-                    <div class="flex justify-between mb-1 ui-font text-sm font-bold">
-                        <span>SQL & Engenharia de Dados</span><span>88%</span>
-                    </div>
-                    <div class="w-full bg-stone-300 h-3 border border-stone-400">
-                        <div class="bg-black h-full" style="width: 88%"></div>
-                    </div>
+                <div class="border border-stone-300 p-4">
+                    <h3 class="ui-font font-bold text-sm mb-2">BI &amp; visualização</h3>
+                    <p class="text-stone-600 text-sm">Streamlit, Plotly Dash, OpenPyXL, KPIs e relatórios</p>
                 </div>
-                <div>
-                    <div class="flex justify-between mb-1 ui-font text-sm font-bold">
-                        <span>Dashboards & BI</span><span>90%</span>
-                    </div>
-                    <div class="w-full bg-stone-300 h-3 border border-stone-400">
-                        <div class="bg-black h-full" style="width: 90%"></div>
-                    </div>
-                </div>
-                <div>
-                    <div class="flex justify-between mb-1 ui-font text-sm font-bold">
-                        <span>Machine Learning & Previsão</span><span>82%</span>
-                    </div>
-                    <div class="w-full bg-stone-300 h-3 border border-stone-400">
-                        <div class="bg-black h-full" style="width: 82%"></div>
-                    </div>
+                <div class="border border-stone-300 p-4">
+                    <h3 class="ui-font font-bold text-sm mb-2">Machine Learning &amp; previsão</h3>
+                    <p class="text-stone-600 text-sm">XGBoost, Holt-Winters, FP-Growth, elasticidade de preço</p>
                 </div>
             </div>
 
@@ -923,22 +916,29 @@
             <p class="text-stone-500 italic mb-8">Interessado em automatizar dados? Entre em contato.</p>
 
             <div class="space-y-4 max-w-sm mx-auto ui-font">
+                <a href="https://github.com/mateusjairan/curriculo/blob/main/curriculo_analista_dados.md"
+                    target="_blank" rel="noopener noreferrer"
+                    class="flex items-center justify-between p-4 border-2 border-stone-900 hover:bg-stone-200 transition-colors">
+                    <span class="font-bold">Currículo</span>
+                    <span class="text-sm text-stone-600">Analista de Dados</span>
+                </a>
+
                 <a href="mailto:mateusjairan@outlook.com"
                     class="flex items-center justify-between p-4 border-2 border-stone-900 hover:bg-stone-200 transition-colors">
                     <span class="font-bold">Email</span>
                     <span class="text-sm text-stone-600">mateusjairan@outlook.com</span>
                 </a>
 
-                <a href="https://linkedin.com/in/mateusjairan/" target="_blank"
+                <a href="https://linkedin.com/in/mateusjairan/" target="_blank" rel="noopener noreferrer"
                     class="flex items-center justify-between p-4 border-2 border-stone-900 hover:bg-stone-200 transition-colors">
                     <span class="font-bold">LinkedIn</span>
                     <span class="text-sm text-stone-600">linkedin.com/in/mateusjairan</span>
                 </a>
 
-                <a href="https://github.com/mateusjairan" target="_blank"
+                <a href="https://github.com/mateusjairan" target="_blank" rel="noopener noreferrer"
                     class="flex items-center justify-between p-4 border-2 border-stone-900 bg-stone-900 text-white hover:bg-stone-800 transition-colors">
                     <span class="font-bold">GitHub</span>
-                    <i data-lucide="github" class="w-5 h-5"></i>
+                    <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
                 </a>
             </div>
 
@@ -955,7 +955,7 @@
 
     <!-- NAVEGAÇÃO INFERIOR FIXA (Kindle Style) -->
     <nav
-        class="ui-font fixed bottom-0 w-full bg-stone-50 border-t-2 border-stone-900 flex justify-around py-3 text-[10px] uppercase tracking-widest z-50">
+        class="ui-font fixed bottom-0 w-full bg-stone-50 border-t-2 border-stone-900 flex justify-around py-3 text-[11px] uppercase tracking-widest z-50">
         <a href="#hero"
             class="nav-btn flex flex-col items-center gap-1 text-stone-500 hover:text-stone-900 transition-colors">
             <i data-lucide="home" class="w-5 h-5" stroke-width="1.5"></i>
