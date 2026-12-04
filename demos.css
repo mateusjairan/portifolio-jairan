@@ -36,6 +36,49 @@
     margin: 0 auto;
 }
 
+/* Desktop: demo à esquerda, cards explicativos à direita */
+.projeto-layout {
+    max-width: 42rem;
+    margin: 0 auto;
+}
+
+@media (min-width: 1024px) and (max-width: 1151px) {
+    .projeto-layout {
+        max-width: 72rem;
+    }
+
+    .projeto-layout__cards {
+        max-width: 42rem;
+        margin: 0 auto;
+    }
+}
+
+@media (min-width: 1152px) {
+    .projeto-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.9fr) minmax(300px, 1fr);
+        gap: 2rem;
+        align-items: start;
+        max-width: 84rem;
+    }
+
+    .projeto-layout__cards {
+        grid-column: 2;
+        grid-row: 1;
+        min-width: 0;
+    }
+
+    .projeto-layout > .demo-wide {
+        grid-column: 1;
+        grid-row: 1;
+        min-width: 0;
+    }
+
+    .projeto-layout .demo {
+        margin-top: 0;
+    }
+}
+
 .demo :focus-visible {
     outline: 2px solid var(--dm-fg);
     outline-offset: 2px;

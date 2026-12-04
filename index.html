@@ -451,114 +451,118 @@
             <h2 class="text-2xl font-bold text-center mb-2">iFood Analytics</h2>
             <div class="h-0.5 w-12 bg-black mx-auto mb-4"></div>
             <p class="text-center text-stone-500 italic mb-12">BI de vendas com dados frescos a cada minuto</p>
-
-            <div class="space-y-6">
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="refresh-cw" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Ingestão incremental</h3>
-                        <p class="text-stone-600 text-sm">Ciclos a cada 5 minutos com cursor, deduplicação por item,
-                            lockfile e reconciliação automática contra o ERP.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="database" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Datalake em Parquet</h3>
-                        <p class="text-stone-600 text-sm">Particionamento por dia e loja, escrita atômica, quarentena
-                            de re-pulls vazios e agregados incrementais.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="server" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">API FastAPI</h3>
-                        <p class="text-stone-600 text-sm">Consultas em milissegundos via DuckDB, autenticação por
-                            token, rate limit e telemetria OpenTelemetry.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="gauge" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Dashboard ao vivo</h3>
-                        <p class="text-stone-600 text-sm">KPIs, vendas por hora, ranking de lojas e top produtos, com
-                            auto-refresh de 1 minuto e status de qualidade dos dados.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
-                <span class="px-3 py-1 border border-stone-400 text-xs">Python</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Parquet</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">DuckDB</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Pytest</span>
-            </div>
         </div>
 
-        <div class="demo-wide">
-            <!-- Demonstração interativa · iFood Analytics -->
-            <div class="demo" id="demo-ifood">
-                <div class="demo__bar">
-                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Painel de vendas ·
-                        ao vivo</span>
-                    <span class="demo__stamp" data-freshness>atualizado agora</span>
-                </div>
-                <div class="demo__body">
-                    <div class="dm-kpis">
-                        <div class="dm-kpi">
-                            <span class="dm-kpi__label">Vendas até agora</span>
-                            <span class="dm-kpi__value" data-kpi="vendas">R$ 0,00</span>
-                            <span class="dm-kpi__sub">desde 08h · ciclo de 5 min</span>
+        <div class="projeto-layout">
+            <aside class="projeto-layout__cards">
+                <div class="space-y-6">
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="refresh-cw" class="w-6 h-6"></i>
                         </div>
-                        <div class="dm-kpi">
-                            <span class="dm-kpi__label">Pedidos</span>
-                            <span class="dm-kpi__value" data-kpi="pedidos">0</span>
-                            <span class="dm-kpi__sub">deduplicados por item</span>
-                        </div>
-                        <div class="dm-kpi">
-                            <span class="dm-kpi__label">Ticket médio</span>
-                            <span class="dm-kpi__value" data-kpi="ticket">R$ 0,00</span>
-                            <span class="dm-kpi__sub">por pedido</span>
-                        </div>
-                        <div class="dm-kpi">
-                            <span class="dm-kpi__label">Projeção do dia</span>
-                            <span class="dm-kpi__value" data-kpi="projecao">R$ 0,00</span>
-                            <span class="dm-kpi__sub">meta R$ 58.000</span>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Ingestão incremental</h3>
+                            <p class="text-stone-600 text-sm">Ciclos a cada 5 minutos com cursor, deduplicação por item,
+                                lockfile e reconciliação automática contra o ERP.</p>
                         </div>
                     </div>
 
-                    <div class="dm-chart">
-                        <div class="dm-chart__plot" data-bars role="img"
-                            aria-label="Vendas por hora — dados fictícios"></div>
-                        <div class="dm-chart__axis" data-axis aria-hidden="true"></div>
-                    </div>
-
-                    <div class="dm-split">
-                        <div>
-                            <p class="dm-block__head">Ranking de lojas</p>
-                            <ul class="dm-rank" data-ranks></ul>
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="database" class="w-6 h-6"></i>
                         </div>
                         <div>
-                            <p class="dm-block__head">Top produtos</p>
-                            <ul class="dm-rank dm-rank--plain" data-top></ul>
+                            <h3 class="font-bold mb-1 ui-font">Datalake em Parquet</h3>
+                            <p class="text-stone-600 text-sm">Particionamento por dia e loja, escrita atômica, quarentena
+                                de re-pulls vazios e agregados incrementais.</p>
+                        </div>
+                    </div>
+
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="server" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">API FastAPI</h3>
+                            <p class="text-stone-600 text-sm">Consultas em milissegundos via DuckDB, autenticação por
+                                token, rate limit e telemetria OpenTelemetry.</p>
+                        </div>
+                    </div>
+
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="gauge" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Dashboard ao vivo</h3>
+                            <p class="text-stone-600 text-sm">KPIs, vendas por hora, ranking de lojas e top produtos, com
+                                auto-refresh de 1 minuto e status de qualidade dos dados.</p>
                         </div>
                     </div>
                 </div>
-                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>ERP → parquet →
-                        DuckDB → dashboard</span></p>
+
+                <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Python</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Parquet</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">DuckDB</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Pytest</span>
+                </div>
+            </aside>
+
+            <div class="demo-wide">
+                <!-- Demonstração interativa · iFood Analytics -->
+                <div class="demo" id="demo-ifood">
+                    <div class="demo__bar">
+                        <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Painel de vendas ·
+                            ao vivo</span>
+                        <span class="demo__stamp" data-freshness>atualizado agora</span>
+                    </div>
+                    <div class="demo__body">
+                        <div class="dm-kpis">
+                            <div class="dm-kpi">
+                                <span class="dm-kpi__label">Vendas até agora</span>
+                                <span class="dm-kpi__value" data-kpi="vendas">R$ 0,00</span>
+                                <span class="dm-kpi__sub">desde 08h · ciclo de 5 min</span>
+                            </div>
+                            <div class="dm-kpi">
+                                <span class="dm-kpi__label">Pedidos</span>
+                                <span class="dm-kpi__value" data-kpi="pedidos">0</span>
+                                <span class="dm-kpi__sub">deduplicados por item</span>
+                            </div>
+                            <div class="dm-kpi">
+                                <span class="dm-kpi__label">Ticket médio</span>
+                                <span class="dm-kpi__value" data-kpi="ticket">R$ 0,00</span>
+                                <span class="dm-kpi__sub">por pedido</span>
+                            </div>
+                            <div class="dm-kpi">
+                                <span class="dm-kpi__label">Projeção do dia</span>
+                                <span class="dm-kpi__value" data-kpi="projecao">R$ 0,00</span>
+                                <span class="dm-kpi__sub">meta R$ 58.000</span>
+                            </div>
+                        </div>
+
+                        <div class="dm-chart">
+                            <div class="dm-chart__plot" data-bars role="img"
+                                aria-label="Vendas por hora — dados fictícios"></div>
+                            <div class="dm-chart__axis" data-axis aria-hidden="true"></div>
+                        </div>
+
+                        <div class="dm-split">
+                            <div>
+                                <p class="dm-block__head">Ranking de lojas</p>
+                                <ul class="dm-rank" data-ranks></ul>
+                            </div>
+                            <div>
+                                <p class="dm-block__head">Top produtos</p>
+                                <ul class="dm-rank dm-rank--plain" data-top></ul>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>ERP → parquet →
+                            DuckDB → dashboard</span></p>
+                </div>
             </div>
         </div>
     </section>
@@ -571,111 +575,115 @@
             <div class="h-0.5 w-12 bg-black mx-auto mb-4"></div>
             <p class="text-center text-stone-500 italic mb-12">Uma resposta simples para uma pergunta diária: quanto
                 vamos vender hoje?</p>
-
-            <div class="space-y-6">
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="git-merge" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Duas formas de prever, uma resposta</h3>
-                        <p class="text-stone-600 text-sm">O sistema combina duas maneiras de estimar as vendas: uma olha
-                            o histórico e a outra observa o comportamento do dia a dia. Quando as duas concordam, a
-                            previsão fica mais confiável.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="activity" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Atualização ao longo do dia</h3>
-                        <p class="text-stone-600 text-sm">De manhã, o painel mostra a expectativa para o dia. Conforme
-                            as vendas entram, ele ajusta o número e se aproxima cada vez mais do resultado real.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="calendar-clock" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Trabalho automático</h3>
-                        <p class="text-stone-600 text-sm">Todos os dias o sistema busca os dados, recalcula a previsão e
-                            atualiza o painel sozinho — sem ninguém precisar apertar um botão.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="target" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Fácil de acompanhar</h3>
-                        <p class="text-stone-600 text-sm">O painel compara o previsto com o realizado, mostra se a meta
-                            do mês está ao alcance e projeta os próximos dias e o restante do ano.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
-                <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Plotly Dash</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Holt-Winters</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">XGBoost</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Postgres</span>
-            </div>
         </div>
 
-        <div class="demo-wide">
-            <!-- Demonstração interativa · Pricing BI -->
-            <div class="demo" id="demo-pricing">
-                <div class="demo__bar">
-                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Previsão de vendas ·
-                        hoje</span>
-                    <span class="demo__stamp" data-p-clock>14h00</span>
-                </div>
-                <div class="demo__body">
-                    <div class="dm-hero">
+        <div class="projeto-layout">
+            <aside class="projeto-layout__cards">
+                <div class="space-y-6">
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="git-merge" class="w-6 h-6"></i>
+                        </div>
                         <div>
-                            <span class="dm-kpi__label">Previsão do dia</span>
-                            <span class="dm-hero__value" data-p-forecast>R$ 0,00</span>
-                            <span class="dm-hero__sub" data-p-band>faixa provável</span>
-                        </div>
-                        <div class="dm-hero__side">
-                            <div>
-                                <span class="dm-kpi__label">Realizado até agora</span>
-                                <b data-p-realized>R$ 0,00</b>
-                            </div>
-                            <div>
-                                <span class="dm-kpi__label">Assertividade</span>
-                                <b data-p-acc>—</b>
-                            </div>
+                            <h3 class="font-bold mb-1 ui-font">Duas formas de prever, uma resposta</h3>
+                            <p class="text-stone-600 text-sm">O sistema combina duas maneiras de estimar as vendas: uma olha
+                                o histórico e a outra observa o comportamento do dia a dia. Quando as duas concordam, a
+                                previsão fica mais confiável.</p>
                         </div>
                     </div>
 
-                    <div class="dm-plot">
-                        <div class="dm-plot__legend" aria-hidden="true">
-                            <span><i class="dm-plot__key dm-plot__key--dash"></i> previsto</span>
-                            <span><i class="dm-plot__key"></i> realizado</span>
-                            <span><i class="dm-plot__key dm-plot__key--band"></i> faixa provável</span>
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="activity" class="w-6 h-6"></i>
                         </div>
-                        <div data-p-plot></div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Atualização ao longo do dia</h3>
+                            <p class="text-stone-600 text-sm">De manhã, o painel mostra a expectativa para o dia. Conforme
+                                as vendas entram, ele ajusta o número e se aproxima cada vez mais do resultado real.</p>
+                        </div>
                     </div>
 
-                    <div class="dm-controls">
-                        <button type="button" class="dm-btn dm-btn--solid" data-p-play>Rodar o dia</button>
-                        <label class="dm-slider">
-                            <span class="dm-sr">Hora do dia</span>
-                            <input type="range" min="8" max="22" step="1" value="14" data-p-slider>
-                        </label>
-                        <span class="dm-controls__val" data-p-clock>14h00</span>
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="calendar-clock" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Trabalho automático</h3>
+                            <p class="text-stone-600 text-sm">Todos os dias o sistema busca os dados, recalcula a previsão e
+                                atualiza o painel sozinho — sem ninguém precisar apertar um botão.</p>
+                        </div>
                     </div>
-                    <p class="dm-hero__sub" data-p-caption>Previsão revisada ao longo do dia.</p>
+
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="target" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Fácil de acompanhar</h3>
+                            <p class="text-stone-600 text-sm">O painel compara o previsto com o realizado, mostra se a meta
+                                do mês está ao alcance e projeta os próximos dias e o restante do ano.</p>
+                        </div>
+                    </div>
                 </div>
-                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>Holt-Winters +
-                        XGBoost · revisão de hora em hora</span></p>
+
+                <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
+                    <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Plotly Dash</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Holt-Winters</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">XGBoost</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Postgres</span>
+                </div>
+            </aside>
+
+            <div class="demo-wide">
+                <!-- Demonstração interativa · Pricing BI -->
+                <div class="demo" id="demo-pricing">
+                    <div class="demo__bar">
+                        <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Previsão de vendas ·
+                            hoje</span>
+                        <span class="demo__stamp" data-p-clock>14h00</span>
+                    </div>
+                    <div class="demo__body">
+                        <div class="dm-hero">
+                            <div>
+                                <span class="dm-kpi__label">Previsão do dia</span>
+                                <span class="dm-hero__value" data-p-forecast>R$ 0,00</span>
+                                <span class="dm-hero__sub" data-p-band>faixa provável</span>
+                            </div>
+                            <div class="dm-hero__side">
+                                <div>
+                                    <span class="dm-kpi__label">Realizado até agora</span>
+                                    <b data-p-realized>R$ 0,00</b>
+                                </div>
+                                <div>
+                                    <span class="dm-kpi__label">Assertividade</span>
+                                    <b data-p-acc>—</b>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dm-plot">
+                            <div class="dm-plot__legend" aria-hidden="true">
+                                <span><i class="dm-plot__key dm-plot__key--dash"></i> previsto</span>
+                                <span><i class="dm-plot__key"></i> realizado</span>
+                                <span><i class="dm-plot__key dm-plot__key--band"></i> faixa provável</span>
+                            </div>
+                            <div data-p-plot></div>
+                        </div>
+
+                        <div class="dm-controls">
+                            <button type="button" class="dm-btn dm-btn--solid" data-p-play>Rodar o dia</button>
+                            <label class="dm-slider">
+                                <span class="dm-sr">Hora do dia</span>
+                                <input type="range" min="8" max="22" step="1" value="14" data-p-slider>
+                            </label>
+                            <span class="dm-controls__val" data-p-clock>14h00</span>
+                        </div>
+                        <p class="dm-hero__sub" data-p-caption>Previsão revisada ao longo do dia.</p>
+                    </div>
+                    <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>Holt-Winters +
+                            XGBoost · revisão de hora em hora</span></p>
+                </div>
             </div>
         </div>
     </section>
@@ -723,111 +731,115 @@
             <h2 class="text-2xl font-bold text-center mb-2">Coleta E-commerce</h2>
             <div class="h-0.5 w-12 bg-black mx-auto mb-4"></div>
             <p class="text-center text-stone-500 italic mb-12">Catálogo inteiro da Pague Menos em uma planilha</p>
-
-            <div class="space-y-6">
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="search-code" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">API GraphQL mapeada</h3>
-                        <p class="text-stone-600 text-sm">Engenharia reversa dos endpoints do e-commerce com paginação
-                            e tratamento de falhas.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="list-checks" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Alvos flexíveis</h3>
-                        <p class="text-stone-600 text-sm">Departamentos, categorias, subcategorias, marcas ou uma lista
-                            de EANs/SKUs enviada em arquivo.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="workflow" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Jobs assíncronos</h3>
-                        <p class="text-stone-600 text-sm">Scraping em segundo plano com progresso em tempo real, logs e
-                            resultados consolidados.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="file-spreadsheet" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Excel pronto</h3>
-                        <p class="text-stone-600 text-sm">EAN, nome, preços e ofertas organizados, com estratégia
-                            híbrida de busca para maximizar o sucesso.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
-                <span class="px-3 py-1 border border-stone-400 text-xs">Python</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">GraphQL</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">OpenPyXL</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">98% sucesso</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">3h coleta</span>
-            </div>
         </div>
 
-        <div class="demo-wide">
-            <!-- Demonstração interativa · Coleta Pague Menos -->
-            <div class="demo" id="demo-coleta">
-                <div class="demo__bar">
-                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Job #1487 · catálogo
-                        Pague Menos</span>
-                    <span class="demo__stamp" data-c-status>pronto</span>
-                </div>
-                <div class="demo__body">
-                    <div class="dm-targets">
-                        <span class="dm-targets__label">Alvo</span>
-                        <button type="button" class="dm-chip is-on" aria-pressed="true"
-                            data-c-target="Departamentos">Departamentos</button>
-                        <button type="button" class="dm-chip" aria-pressed="false"
-                            data-c-target="Categoria">Categoria</button>
-                        <button type="button" class="dm-chip" aria-pressed="false"
-                            data-c-target="Lista de EANs">Lista de EANs</button>
-                    </div>
-
-                    <div class="dm-progress">
-                        <div class="dm-progress__bar" data-c-bar></div>
-                    </div>
-                    <div class="dm-stats">
-                        <span><b data-c-count>0</b> produtos</span>
-                        <span><b data-c-pages>0</b> páginas</span>
-                        <span><b data-c-fails>0</b> falhas tratadas</span>
-                        <span data-c-pct>0%</span>
-                    </div>
-
-                    <div class="dm-log" data-c-log aria-label="Log da coleta (simulado)"></div>
-
-                    <div class="dm-controls">
-                        <button type="button" class="dm-btn dm-btn--solid" data-c-start>Iniciar coleta</button>
-                        <span class="dm-controls__hint">Versão acelerada · no projeto real: 56.390 produtos em
-                            ~3h</span>
-                    </div>
-
-                    <div class="dm-result" data-c-result hidden>
-                        <span class="dm-badge">XLSX</span>
+        <div class="projeto-layout">
+            <aside class="projeto-layout__cards">
+                <div class="space-y-6">
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="search-code" class="w-6 h-6"></i>
+                        </div>
                         <div>
-                            <strong>catalogo_pague_menos_ficticio.xlsx</strong>
-                            <span data-c-summary>pronto para download</span>
+                            <h3 class="font-bold mb-1 ui-font">API GraphQL mapeada</h3>
+                            <p class="text-stone-600 text-sm">Engenharia reversa dos endpoints do e-commerce com paginação
+                                e tratamento de falhas.</p>
+                        </div>
+                    </div>
+
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="list-checks" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Alvos flexíveis</h3>
+                            <p class="text-stone-600 text-sm">Departamentos, categorias, subcategorias, marcas ou uma lista
+                                de EANs/SKUs enviada em arquivo.</p>
+                        </div>
+                    </div>
+
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="workflow" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Jobs assíncronos</h3>
+                            <p class="text-stone-600 text-sm">Scraping em segundo plano com progresso em tempo real, logs e
+                                resultados consolidados.</p>
+                        </div>
+                    </div>
+
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="file-spreadsheet" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Excel pronto</h3>
+                            <p class="text-stone-600 text-sm">EAN, nome, preços e ofertas organizados, com estratégia
+                                híbrida de busca para maximizar o sucesso.</p>
                         </div>
                     </div>
                 </div>
-                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>GraphQL → FastAPI →
-                        OpenPyXL</span></p>
+
+                <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Python</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">GraphQL</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">OpenPyXL</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">98% sucesso</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">3h coleta</span>
+                </div>
+            </aside>
+
+            <div class="demo-wide">
+                <!-- Demonstração interativa · Coleta Pague Menos -->
+                <div class="demo" id="demo-coleta">
+                    <div class="demo__bar">
+                        <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Job #1487 · catálogo
+                            Pague Menos</span>
+                        <span class="demo__stamp" data-c-status>pronto</span>
+                    </div>
+                    <div class="demo__body">
+                        <div class="dm-targets">
+                            <span class="dm-targets__label">Alvo</span>
+                            <button type="button" class="dm-chip is-on" aria-pressed="true"
+                                data-c-target="Departamentos">Departamentos</button>
+                            <button type="button" class="dm-chip" aria-pressed="false"
+                                data-c-target="Categoria">Categoria</button>
+                            <button type="button" class="dm-chip" aria-pressed="false"
+                                data-c-target="Lista de EANs">Lista de EANs</button>
+                        </div>
+
+                        <div class="dm-progress">
+                            <div class="dm-progress__bar" data-c-bar></div>
+                        </div>
+                        <div class="dm-stats">
+                            <span><b data-c-count>0</b> produtos</span>
+                            <span><b data-c-pages>0</b> páginas</span>
+                            <span><b data-c-fails>0</b> falhas tratadas</span>
+                            <span data-c-pct>0%</span>
+                        </div>
+
+                        <div class="dm-log" data-c-log aria-label="Log da coleta (simulado)"></div>
+
+                        <div class="dm-controls">
+                            <button type="button" class="dm-btn dm-btn--solid" data-c-start>Iniciar coleta</button>
+                            <span class="dm-controls__hint">Versão acelerada · no projeto real: 56.390 produtos em
+                                ~3h</span>
+                        </div>
+
+                        <div class="dm-result" data-c-result hidden>
+                            <span class="dm-badge">XLSX</span>
+                            <div>
+                                <strong>catalogo_pague_menos_ficticio.xlsx</strong>
+                                <span data-c-summary>pronto para download</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>GraphQL → FastAPI →
+                            OpenPyXL</span></p>
+                </div>
             </div>
         </div>
     </section>
@@ -892,105 +904,109 @@
             <h2 class="text-2xl font-bold text-center mb-2">Consulta Estoque SB</h2>
             <div class="h-0.5 w-12 bg-white mx-auto mb-4"></div>
             <p class="text-center text-white/70 italic mb-12">Relatório consolidado de estoque, do ERP ao email</p>
-
-            <div class="grid grid-cols-2 gap-6 text-left">
-                <div class="border border-white/20 p-4">
-                    <i data-lucide="database" class="w-6 h-6 mb-2"></i>
-                    <h3 class="font-bold ui-font text-sm mb-1">Extração SQL</h3>
-                    <p class="text-white/70 text-xs">Estoque, cadastro, vendas de 30/60 dias e faceamento em uma única
-                        consulta</p>
-                </div>
-                <div class="border border-white/20 p-4">
-                    <i data-lucide="sparkles" class="w-6 h-6 mb-2"></i>
-                    <h3 class="font-bold ui-font text-sm mb-1">Enriquecimento semântico</h3>
-                    <p class="text-white/70 text-xs">Radar em Parquet com fallback para Excel e validações de
-                        qualidade</p>
-                </div>
-                <div class="border border-white/20 p-4">
-                    <i data-lucide="workflow" class="w-6 h-6 mb-2"></i>
-                    <h3 class="font-bold ui-font text-sm mb-1">Orquestração Prefect</h3>
-                    <p class="text-white/70 text-xs">Extract, Load, Notify e Cleanup com retries e schedule Seg–Sex</p>
-                </div>
-                <div class="border border-white/20 p-4">
-                    <i data-lucide="mail-check" class="w-6 h-6 mb-2"></i>
-                    <h3 class="font-bold ui-font text-sm mb-1">Entrega monitorada</h3>
-                    <p class="text-white/70 text-xs">Excel por email, manifest de execução, health check e Docker
-                        Compose</p>
-                </div>
-            </div>
-
-            <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
-                <span class="px-2 py-0.5 border border-white/30 text-xs">38.265 produtos</span>
-                <span class="px-2 py-0.5 border border-white/30 text-xs">~55 s</span>
-                <span class="px-2 py-0.5 border border-white/30 text-xs">Seg–Sex 04:30</span>
-                <span class="px-2 py-0.5 border border-white/30 text-xs">Prefect</span>
-                <span class="px-2 py-0.5 border border-white/30 text-xs">Docker</span>
-            </div>
         </div>
 
-        <div class="demo-wide">
-            <!-- Demonstração interativa · Consulta Estoque SB -->
-            <div class="demo demo--dark" id="demo-estoque">
-                <div class="demo__bar">
-                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Pipeline diário ·
-                        seg–sex 04:30</span>
-                    <span class="demo__stamp" data-e-stamp>aguardando</span>
-                </div>
-                <div class="demo__body">
-                    <div class="dm-flow">
-                        <div class="dm-step" data-e-step="extract" data-state="idle">
-                            <span class="dm-step__idx">01 · extract</span>
-                            <span class="dm-step__name">Extração SQL</span>
-                            <span class="dm-step__meta">Estoque, cadastro, vendas 30/60d · <b data-e-time>—</b></span>
-                            <span class="dm-step__state" data-e-state>aguardando</span>
-                        </div>
-                        <div class="dm-step" data-e-step="load" data-state="idle">
-                            <span class="dm-step__idx">02 · load</span>
-                            <span class="dm-step__name">Parquet + Excel</span>
-                            <span class="dm-step__meta">Radar semântico e validações · <b data-e-time>—</b></span>
-                            <span class="dm-step__state" data-e-state>aguardando</span>
-                        </div>
-                        <div class="dm-step" data-e-step="notify" data-state="idle">
-                            <span class="dm-step__idx">03 · notify</span>
-                            <span class="dm-step__name">E-mail + manifest</span>
-                            <span class="dm-step__meta">Entrega monitorada · <b data-e-time>—</b></span>
-                            <span class="dm-step__state" data-e-state>aguardando</span>
-                        </div>
-                        <div class="dm-step" data-e-step="cleanup" data-state="idle">
-                            <span class="dm-step__idx">04 · cleanup</span>
-                            <span class="dm-step__name">Health check</span>
-                            <span class="dm-step__meta">Temporários e retries · <b data-e-time>—</b></span>
-                            <span class="dm-step__state" data-e-state>aguardando</span>
-                        </div>
+        <div class="projeto-layout">
+            <aside class="projeto-layout__cards">
+                <div class="grid grid-cols-2 gap-6 text-left">
+                    <div class="border border-white/20 p-4">
+                        <i data-lucide="database" class="w-6 h-6 mb-2"></i>
+                        <h3 class="font-bold ui-font text-sm mb-1">Extração SQL</h3>
+                        <p class="text-white/70 text-xs">Estoque, cadastro, vendas de 30/60 dias e faceamento em uma única
+                            consulta</p>
                     </div>
-
-                    <div class="dm-kpis dm-kpis--3">
-                        <div class="dm-kpi">
-                            <span class="dm-kpi__label">Itens consolidados</span>
-                            <span class="dm-kpi__value" data-e-itens>—</span>
-                            <span class="dm-kpi__sub">estoque + cadastro + vendas</span>
-                        </div>
-                        <div class="dm-kpi">
-                            <span class="dm-kpi__label">Novidades no radar</span>
-                            <span class="dm-kpi__value" data-e-novos>—</span>
-                            <span class="dm-kpi__sub">itens sem histórico</span>
-                        </div>
-                        <div class="dm-kpi">
-                            <span class="dm-kpi__label">Duração da run</span>
-                            <span class="dm-kpi__value" data-e-tempo>—</span>
-                            <span class="dm-kpi__sub">com retries automáticos</span>
-                        </div>
+                    <div class="border border-white/20 p-4">
+                        <i data-lucide="sparkles" class="w-6 h-6 mb-2"></i>
+                        <h3 class="font-bold ui-font text-sm mb-1">Enriquecimento semântico</h3>
+                        <p class="text-white/70 text-xs">Radar em Parquet com fallback para Excel e validações de
+                            qualidade</p>
                     </div>
-
-                    <div class="dm-log" data-e-log aria-label="Log da execução (simulado)"></div>
-
-                    <div class="dm-controls">
-                        <button type="button" class="dm-btn dm-btn--solid" data-e-run>Executar novamente</button>
-                        <span class="dm-controls__hint">Prefect · retries + schedule automático</span>
+                    <div class="border border-white/20 p-4">
+                        <i data-lucide="workflow" class="w-6 h-6 mb-2"></i>
+                        <h3 class="font-bold ui-font text-sm mb-1">Orquestração Prefect</h3>
+                        <p class="text-white/70 text-xs">Extract, Load, Notify e Cleanup com retries e schedule Seg–Sex</p>
+                    </div>
+                    <div class="border border-white/20 p-4">
+                        <i data-lucide="mail-check" class="w-6 h-6 mb-2"></i>
+                        <h3 class="font-bold ui-font text-sm mb-1">Entrega monitorada</h3>
+                        <p class="text-white/70 text-xs">Excel por email, manifest de execução, health check e Docker
+                            Compose</p>
                     </div>
                 </div>
-                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>Prefect → PostgreSQL →
-                        Excel → e-mail</span></p>
+
+                <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
+                    <span class="px-2 py-0.5 border border-white/30 text-xs">38.265 produtos</span>
+                    <span class="px-2 py-0.5 border border-white/30 text-xs">~55 s</span>
+                    <span class="px-2 py-0.5 border border-white/30 text-xs">Seg–Sex 04:30</span>
+                    <span class="px-2 py-0.5 border border-white/30 text-xs">Prefect</span>
+                    <span class="px-2 py-0.5 border border-white/30 text-xs">Docker</span>
+                </div>
+            </aside>
+
+            <div class="demo-wide">
+                <!-- Demonstração interativa · Consulta Estoque SB -->
+                <div class="demo demo--dark" id="demo-estoque">
+                    <div class="demo__bar">
+                        <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Pipeline diário ·
+                            seg–sex 04:30</span>
+                        <span class="demo__stamp" data-e-stamp>aguardando</span>
+                    </div>
+                    <div class="demo__body">
+                        <div class="dm-flow">
+                            <div class="dm-step" data-e-step="extract" data-state="idle">
+                                <span class="dm-step__idx">01 · extract</span>
+                                <span class="dm-step__name">Extração SQL</span>
+                                <span class="dm-step__meta">Estoque, cadastro, vendas 30/60d · <b data-e-time>—</b></span>
+                                <span class="dm-step__state" data-e-state>aguardando</span>
+                            </div>
+                            <div class="dm-step" data-e-step="load" data-state="idle">
+                                <span class="dm-step__idx">02 · load</span>
+                                <span class="dm-step__name">Parquet + Excel</span>
+                                <span class="dm-step__meta">Radar semântico e validações · <b data-e-time>—</b></span>
+                                <span class="dm-step__state" data-e-state>aguardando</span>
+                            </div>
+                            <div class="dm-step" data-e-step="notify" data-state="idle">
+                                <span class="dm-step__idx">03 · notify</span>
+                                <span class="dm-step__name">E-mail + manifest</span>
+                                <span class="dm-step__meta">Entrega monitorada · <b data-e-time>—</b></span>
+                                <span class="dm-step__state" data-e-state>aguardando</span>
+                            </div>
+                            <div class="dm-step" data-e-step="cleanup" data-state="idle">
+                                <span class="dm-step__idx">04 · cleanup</span>
+                                <span class="dm-step__name">Health check</span>
+                                <span class="dm-step__meta">Temporários e retries · <b data-e-time>—</b></span>
+                                <span class="dm-step__state" data-e-state>aguardando</span>
+                            </div>
+                        </div>
+
+                        <div class="dm-kpis dm-kpis--3">
+                            <div class="dm-kpi">
+                                <span class="dm-kpi__label">Itens consolidados</span>
+                                <span class="dm-kpi__value" data-e-itens>—</span>
+                                <span class="dm-kpi__sub">estoque + cadastro + vendas</span>
+                            </div>
+                            <div class="dm-kpi">
+                                <span class="dm-kpi__label">Novidades no radar</span>
+                                <span class="dm-kpi__value" data-e-novos>—</span>
+                                <span class="dm-kpi__sub">itens sem histórico</span>
+                            </div>
+                            <div class="dm-kpi">
+                                <span class="dm-kpi__label">Duração da run</span>
+                                <span class="dm-kpi__value" data-e-tempo>—</span>
+                                <span class="dm-kpi__sub">com retries automáticos</span>
+                            </div>
+                        </div>
+
+                        <div class="dm-log" data-e-log aria-label="Log da execução (simulado)"></div>
+
+                        <div class="dm-controls">
+                            <button type="button" class="dm-btn dm-btn--solid" data-e-run>Executar novamente</button>
+                            <span class="dm-controls__hint">Prefect · retries + schedule automático</span>
+                        </div>
+                    </div>
+                    <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>Prefect → PostgreSQL →
+                            Excel → e-mail</span></p>
+                </div>
             </div>
         </div>
     </section>
@@ -1002,101 +1018,105 @@
             <h2 class="text-2xl font-bold text-center mb-2">Análise de Cupons Fiscais</h2>
             <div class="h-0.5 w-12 bg-black mx-auto mb-4"></div>
             <p class="text-center text-stone-500 italic mb-12">Do banco de vendas ao insight de negócio</p>
-
-            <div class="space-y-6">
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="database" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">ETL em lotes</h3>
-                        <p class="text-stone-600 text-sm">Extração do PostgreSQL em blocos de 50 mil registros para
-                            Parquet/CSV, com Excel de resumo por classificação.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="shopping-basket" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Cross-selling e elasticidade</h3>
-                        <p class="text-stone-600 text-sm">Pares de produtos, sensibilidade preço-demanda e análise de
-                            cupons exclusivos por categoria.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="share-2" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">Regras de associação</h3>
-                        <p class="text-stone-600 text-sm">FP-Growth com treinamento agendado e manutenção do modelo de
-                            recomendações.</p>
-                    </div>
-                </div>
-
-                <div class="ink-card p-5 flex gap-4">
-                    <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
-                        <i data-lucide="plug-zap" class="w-6 h-6"></i>
-                    </div>
-                    <div>
-                        <h3 class="font-bold mb-1 ui-font">API de recomendações</h3>
-                        <p class="text-stone-600 text-sm">FastAPI para consultas e sugestões de produtos, além de
-                            dashboards Streamlit para elasticidade.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
-                <span class="px-3 py-1 border border-stone-400 text-xs">Python</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">SQLAlchemy</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Parquet</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">FP-Growth</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
-                <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
-            </div>
         </div>
 
-        <div class="demo-wide">
-            <!-- Demonstração interativa · Cupons Fiscais -->
-            <div class="demo" id="demo-cupons">
-                <div class="demo__bar">
-                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Recomendador de
-                        cesta</span>
-                    <span class="demo__stamp">FP-Growth · modelo v3</span>
-                </div>
-                <div class="demo__body">
-                    <div class="dm-targets">
-                        <span class="dm-targets__label">Produto</span>
-                        <button type="button" class="dm-chip is-on" aria-pressed="true"
-                            data-k-chip="dipirona">Dipirona</button>
-                        <button type="button" class="dm-chip" aria-pressed="false"
-                            data-k-chip="whey">Whey</button>
-                        <button type="button" class="dm-chip" aria-pressed="false"
-                            data-k-chip="protetor">Protetor solar</button>
-                        <button type="button" class="dm-chip" aria-pressed="false"
-                            data-k-chip="fralda">Fralda</button>
-                    </div>
-
-                    <div class="dm-cross">
-                        <div class="dm-cross__head">
-                            <span class="dm-kpi__label">Quem compra</span>
-                            <strong data-k-product>Dipirona 500mg 20cp</strong>
-                            <span class="dm-cross__also">também leva</span>
-                            <p class="dm-cross__meta" data-k-rule>—</p>
+        <div class="projeto-layout">
+            <aside class="projeto-layout__cards">
+                <div class="space-y-6">
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="database" class="w-6 h-6"></i>
                         </div>
-                        <ul class="dm-rules" data-k-rules></ul>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">ETL em lotes</h3>
+                            <p class="text-stone-600 text-sm">Extração do PostgreSQL em blocos de 50 mil registros para
+                                Parquet/CSV, com Excel de resumo por classificação.</p>
+                        </div>
                     </div>
 
-                    <div class="dm-insight">
-                        <span class="dm-insight__label">Elasticidade preço–demanda</span>
-                        <p data-k-elastic>—</p>
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="shopping-basket" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Cross-selling e elasticidade</h3>
+                            <p class="text-stone-600 text-sm">Pares de produtos, sensibilidade preço-demanda e análise de
+                                cupons exclusivos por categoria.</p>
+                        </div>
+                    </div>
+
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="share-2" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">Regras de associação</h3>
+                            <p class="text-stone-600 text-sm">FP-Growth com treinamento agendado e manutenção do modelo de
+                                recomendações.</p>
+                        </div>
+                    </div>
+
+                    <div class="ink-card p-5 flex gap-4">
+                        <div class="w-12 h-12 border border-stone-400 flex items-center justify-center shrink-0">
+                            <i data-lucide="plug-zap" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold mb-1 ui-font">API de recomendações</h3>
+                            <p class="text-stone-600 text-sm">FastAPI para consultas e sugestões de produtos, além de
+                                dashboards Streamlit para elasticidade.</p>
+                        </div>
                     </div>
                 </div>
-                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>regras de associação
-                        extraídas de cupons fiscais</span></p>
+
+                <div class="flex gap-2 flex-wrap justify-center mt-10 ui-font">
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Python</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">SQLAlchemy</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Parquet</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">FP-Growth</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
+                    <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
+                </div>
+            </aside>
+
+            <div class="demo-wide">
+                <!-- Demonstração interativa · Cupons Fiscais -->
+                <div class="demo" id="demo-cupons">
+                    <div class="demo__bar">
+                        <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Recomendador de
+                            cesta</span>
+                        <span class="demo__stamp">FP-Growth · modelo v3</span>
+                    </div>
+                    <div class="demo__body">
+                        <div class="dm-targets">
+                            <span class="dm-targets__label">Produto</span>
+                            <button type="button" class="dm-chip is-on" aria-pressed="true"
+                                data-k-chip="dipirona">Dipirona</button>
+                            <button type="button" class="dm-chip" aria-pressed="false"
+                                data-k-chip="whey">Whey</button>
+                            <button type="button" class="dm-chip" aria-pressed="false"
+                                data-k-chip="protetor">Protetor solar</button>
+                            <button type="button" class="dm-chip" aria-pressed="false"
+                                data-k-chip="fralda">Fralda</button>
+                        </div>
+
+                        <div class="dm-cross">
+                            <div class="dm-cross__head">
+                                <span class="dm-kpi__label">Quem compra</span>
+                                <strong data-k-product>Dipirona 500mg 20cp</strong>
+                                <span class="dm-cross__also">também leva</span>
+                                <p class="dm-cross__meta" data-k-rule>—</p>
+                            </div>
+                            <ul class="dm-rules" data-k-rules></ul>
+                        </div>
+
+                        <div class="dm-insight">
+                            <span class="dm-insight__label">Elasticidade preço–demanda</span>
+                            <p data-k-elastic>—</p>
+                        </div>
+                    </div>
+                    <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>regras de associação
+                            extraídas de cupons fiscais</span></p>
+                </div>
             </div>
         </div>
     </section>
