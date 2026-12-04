@@ -25,6 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="demos.css">
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900&display=swap"
         rel="stylesheet">
@@ -327,6 +328,8 @@
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">DuckDB</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Streamlit</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">CI/CD</span>
+                                <span class="px-2 py-0.5 border border-white bg-white text-stone-700 text-xs ui-font">demo
+                                    interativa</span>
                             </div>
                         </div>
                     </div>
@@ -352,6 +355,8 @@
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">XGBoost</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Plotly Dash</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">APScheduler</span>
+                                <span class="px-2 py-0.5 border border-white bg-white text-stone-700 text-xs ui-font">demo
+                                    interativa</span>
                             </div>
                         </div>
                     </div>
@@ -376,6 +381,8 @@
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">GraphQL</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">FastAPI</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">56.390 produtos</span>
+                                <span class="px-2 py-0.5 border border-white bg-white text-stone-700 text-xs ui-font">demo
+                                    interativa</span>
                             </div>
                         </div>
                     </div>
@@ -401,6 +408,8 @@
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Prefect</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">PostgreSQL</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Docker</span>
+                                <span class="px-2 py-0.5 border border-white bg-white text-stone-700 text-xs ui-font">demo
+                                    interativa</span>
                             </div>
                         </div>
                     </div>
@@ -425,6 +434,8 @@
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Postgres</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">Parquet</span>
                                 <span class="px-2 py-0.5 border border-white/30 text-xs ui-font">FP-Growth</span>
+                                <span class="px-2 py-0.5 border border-white bg-white text-stone-700 text-xs ui-font">demo
+                                    interativa</span>
                             </div>
                         </div>
                     </div>
@@ -495,6 +506,58 @@
                 <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">Pytest</span>
             </div>
+
+            <!-- Demonstração interativa · iFood Analytics -->
+            <div class="demo" id="demo-ifood">
+                <div class="demo__bar">
+                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Painel de vendas ·
+                        ao vivo</span>
+                    <span class="demo__stamp" data-freshness>atualizado agora</span>
+                </div>
+                <div class="demo__body">
+                    <div class="dm-kpis">
+                        <div class="dm-kpi">
+                            <span class="dm-kpi__label">Vendas até agora</span>
+                            <span class="dm-kpi__value" data-kpi="vendas">R$ 0,00</span>
+                            <span class="dm-kpi__sub">desde 08h · ciclo de 5 min</span>
+                        </div>
+                        <div class="dm-kpi">
+                            <span class="dm-kpi__label">Pedidos</span>
+                            <span class="dm-kpi__value" data-kpi="pedidos">0</span>
+                            <span class="dm-kpi__sub">deduplicados por item</span>
+                        </div>
+                        <div class="dm-kpi">
+                            <span class="dm-kpi__label">Ticket médio</span>
+                            <span class="dm-kpi__value" data-kpi="ticket">R$ 0,00</span>
+                            <span class="dm-kpi__sub">por pedido</span>
+                        </div>
+                        <div class="dm-kpi">
+                            <span class="dm-kpi__label">Projeção do dia</span>
+                            <span class="dm-kpi__value" data-kpi="projecao">R$ 0,00</span>
+                            <span class="dm-kpi__sub">meta R$ 58.000</span>
+                        </div>
+                    </div>
+
+                    <div class="dm-chart">
+                        <div class="dm-chart__plot" data-bars role="img"
+                            aria-label="Vendas por hora — dados fictícios"></div>
+                        <div class="dm-chart__axis" data-axis aria-hidden="true"></div>
+                    </div>
+
+                    <div class="dm-split">
+                        <div>
+                            <p class="dm-block__head">Ranking de lojas</p>
+                            <ul class="dm-rank" data-ranks></ul>
+                        </div>
+                        <div>
+                            <p class="dm-block__head">Top produtos</p>
+                            <ul class="dm-rank dm-rank--plain" data-top></ul>
+                        </div>
+                    </div>
+                </div>
+                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>ERP → parquet →
+                        DuckDB → dashboard</span></p>
+            </div>
         </div>
     </section>
 
@@ -560,6 +623,55 @@
                 <span class="px-3 py-1 border border-stone-400 text-xs">Holt-Winters</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">XGBoost</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">Postgres</span>
+            </div>
+
+            <!-- Demonstração interativa · Pricing BI -->
+            <div class="demo" id="demo-pricing">
+                <div class="demo__bar">
+                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Previsão de vendas ·
+                        hoje</span>
+                    <span class="demo__stamp" data-p-clock>14h00</span>
+                </div>
+                <div class="demo__body">
+                    <div class="dm-hero">
+                        <div>
+                            <span class="dm-kpi__label">Previsão do dia</span>
+                            <span class="dm-hero__value" data-p-forecast>R$ 0,00</span>
+                            <span class="dm-hero__sub" data-p-band>faixa provável</span>
+                        </div>
+                        <div class="dm-hero__side">
+                            <div>
+                                <span class="dm-kpi__label">Realizado até agora</span>
+                                <b data-p-realized>R$ 0,00</b>
+                            </div>
+                            <div>
+                                <span class="dm-kpi__label">Assertividade</span>
+                                <b data-p-acc>—</b>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dm-plot">
+                        <div class="dm-plot__legend" aria-hidden="true">
+                            <span><i class="dm-plot__key dm-plot__key--dash"></i> previsto</span>
+                            <span><i class="dm-plot__key"></i> realizado</span>
+                            <span><i class="dm-plot__key dm-plot__key--band"></i> faixa provável</span>
+                        </div>
+                        <div data-p-plot></div>
+                    </div>
+
+                    <div class="dm-controls">
+                        <button type="button" class="dm-btn dm-btn--solid" data-p-play>Rodar o dia</button>
+                        <label class="dm-slider">
+                            <span class="dm-sr">Hora do dia</span>
+                            <input type="range" min="8" max="22" step="1" value="14" data-p-slider>
+                        </label>
+                        <span class="dm-controls__val" data-p-clock>14h00</span>
+                    </div>
+                    <p class="dm-hero__sub" data-p-caption>Previsão revisada ao longo do dia.</p>
+                </div>
+                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>Holt-Winters +
+                        XGBoost · revisão de hora em hora</span></p>
             </div>
         </div>
     </section>
@@ -663,6 +775,54 @@
                 <span class="px-3 py-1 border border-stone-400 text-xs">98% sucesso</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">3h coleta</span>
             </div>
+
+            <!-- Demonstração interativa · Coleta Pague Menos -->
+            <div class="demo" id="demo-coleta">
+                <div class="demo__bar">
+                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Job #1487 · catálogo
+                        Pague Menos</span>
+                    <span class="demo__stamp" data-c-status>pronto</span>
+                </div>
+                <div class="demo__body">
+                    <div class="dm-targets">
+                        <span class="dm-targets__label">Alvo</span>
+                        <button type="button" class="dm-chip is-on" aria-pressed="true"
+                            data-c-target="Departamentos">Departamentos</button>
+                        <button type="button" class="dm-chip" aria-pressed="false"
+                            data-c-target="Categoria">Categoria</button>
+                        <button type="button" class="dm-chip" aria-pressed="false"
+                            data-c-target="Lista de EANs">Lista de EANs</button>
+                    </div>
+
+                    <div class="dm-progress">
+                        <div class="dm-progress__bar" data-c-bar></div>
+                    </div>
+                    <div class="dm-stats">
+                        <span><b data-c-count>0</b> produtos</span>
+                        <span><b data-c-pages>0</b> páginas</span>
+                        <span><b data-c-fails>0</b> falhas tratadas</span>
+                        <span data-c-pct>0%</span>
+                    </div>
+
+                    <div class="dm-log" data-c-log aria-label="Log da coleta (simulado)"></div>
+
+                    <div class="dm-controls">
+                        <button type="button" class="dm-btn dm-btn--solid" data-c-start>Iniciar coleta</button>
+                        <span class="dm-controls__hint">Versão acelerada · no projeto real: 56.390 produtos em
+                            ~3h</span>
+                    </div>
+
+                    <div class="dm-result" data-c-result hidden>
+                        <span class="dm-badge">XLSX</span>
+                        <div>
+                            <strong>catalogo_pague_menos_ficticio.xlsx</strong>
+                            <span data-c-summary>pronto para download</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>GraphQL → FastAPI →
+                        OpenPyXL</span></p>
+            </div>
         </div>
     </section>
 
@@ -760,6 +920,70 @@
                 <span class="px-2 py-0.5 border border-white/30 text-xs">Prefect</span>
                 <span class="px-2 py-0.5 border border-white/30 text-xs">Docker</span>
             </div>
+
+            <!-- Demonstração interativa · Consulta Estoque SB -->
+            <div class="demo demo--dark" id="demo-estoque">
+                <div class="demo__bar">
+                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Pipeline diário ·
+                        seg–sex 04:30</span>
+                    <span class="demo__stamp" data-e-stamp>aguardando</span>
+                </div>
+                <div class="demo__body">
+                    <div class="dm-flow">
+                        <div class="dm-step" data-e-step="extract" data-state="idle">
+                            <span class="dm-step__idx">01 · extract</span>
+                            <span class="dm-step__name">Extração SQL</span>
+                            <span class="dm-step__meta">Estoque, cadastro, vendas 30/60d · <b data-e-time>—</b></span>
+                            <span class="dm-step__state" data-e-state>aguardando</span>
+                        </div>
+                        <div class="dm-step" data-e-step="load" data-state="idle">
+                            <span class="dm-step__idx">02 · load</span>
+                            <span class="dm-step__name">Parquet + Excel</span>
+                            <span class="dm-step__meta">Radar semântico e validações · <b data-e-time>—</b></span>
+                            <span class="dm-step__state" data-e-state>aguardando</span>
+                        </div>
+                        <div class="dm-step" data-e-step="notify" data-state="idle">
+                            <span class="dm-step__idx">03 · notify</span>
+                            <span class="dm-step__name">E-mail + manifest</span>
+                            <span class="dm-step__meta">Entrega monitorada · <b data-e-time>—</b></span>
+                            <span class="dm-step__state" data-e-state>aguardando</span>
+                        </div>
+                        <div class="dm-step" data-e-step="cleanup" data-state="idle">
+                            <span class="dm-step__idx">04 · cleanup</span>
+                            <span class="dm-step__name">Health check</span>
+                            <span class="dm-step__meta">Temporários e retries · <b data-e-time>—</b></span>
+                            <span class="dm-step__state" data-e-state>aguardando</span>
+                        </div>
+                    </div>
+
+                    <div class="dm-kpis dm-kpis--3">
+                        <div class="dm-kpi">
+                            <span class="dm-kpi__label">Itens consolidados</span>
+                            <span class="dm-kpi__value" data-e-itens>—</span>
+                            <span class="dm-kpi__sub">estoque + cadastro + vendas</span>
+                        </div>
+                        <div class="dm-kpi">
+                            <span class="dm-kpi__label">Novidades no radar</span>
+                            <span class="dm-kpi__value" data-e-novos>—</span>
+                            <span class="dm-kpi__sub">itens sem histórico</span>
+                        </div>
+                        <div class="dm-kpi">
+                            <span class="dm-kpi__label">Duração da run</span>
+                            <span class="dm-kpi__value" data-e-tempo>—</span>
+                            <span class="dm-kpi__sub">com retries automáticos</span>
+                        </div>
+                    </div>
+
+                    <div class="dm-log" data-e-log aria-label="Log da execução (simulado)"></div>
+
+                    <div class="dm-controls">
+                        <button type="button" class="dm-btn dm-btn--solid" data-e-run>Executar novamente</button>
+                        <span class="dm-controls__hint">Prefect · retries + schedule automático</span>
+                    </div>
+                </div>
+                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>Prefect → PostgreSQL →
+                        Excel → e-mail</span></p>
+            </div>
         </div>
     </section>
 
@@ -824,6 +1048,45 @@
                 <span class="px-3 py-1 border border-stone-400 text-xs">FP-Growth</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">FastAPI</span>
                 <span class="px-3 py-1 border border-stone-400 text-xs">Streamlit</span>
+            </div>
+
+            <!-- Demonstração interativa · Cupons Fiscais -->
+            <div class="demo" id="demo-cupons">
+                <div class="demo__bar">
+                    <span class="demo__title"><span class="demo__dot" aria-hidden="true"></span> Recomendador de
+                        cesta</span>
+                    <span class="demo__stamp">FP-Growth · modelo v3</span>
+                </div>
+                <div class="demo__body">
+                    <div class="dm-targets">
+                        <span class="dm-targets__label">Produto</span>
+                        <button type="button" class="dm-chip is-on" aria-pressed="true"
+                            data-k-chip="dipirona">Dipirona</button>
+                        <button type="button" class="dm-chip" aria-pressed="false"
+                            data-k-chip="whey">Whey</button>
+                        <button type="button" class="dm-chip" aria-pressed="false"
+                            data-k-chip="protetor">Protetor solar</button>
+                        <button type="button" class="dm-chip" aria-pressed="false"
+                            data-k-chip="fralda">Fralda</button>
+                    </div>
+
+                    <div class="dm-cross">
+                        <div class="dm-cross__head">
+                            <span class="dm-kpi__label">Quem compra</span>
+                            <strong data-k-product>Dipirona 500mg 20cp</strong>
+                            <span class="dm-cross__also">também leva</span>
+                            <p class="dm-cross__meta" data-k-rule>—</p>
+                        </div>
+                        <ul class="dm-rules" data-k-rules></ul>
+                    </div>
+
+                    <div class="dm-insight">
+                        <span class="dm-insight__label">Elasticidade preço–demanda</span>
+                        <p data-k-elastic>—</p>
+                    </div>
+                </div>
+                <p class="demo__note"><span>Simulação no navegador · dados fictícios</span><span>regras de associação
+                        extraídas de cupons fiscais</span></p>
             </div>
         </div>
     </section>
@@ -1018,6 +1281,7 @@
             targets.forEach((target) => observer.observe(target));
         }
     </script>
+    <script src="demos.js"></script>
 </body>
 
 </html>
