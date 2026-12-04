@@ -29,6 +29,20 @@
     box-shadow: none;
 }
 
+/* As demos saem da coluna estreita e usam a largura da seção */
+.demo-wide {
+    width: 100%;
+    max-width: 72rem;
+    margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+    .demo-wide {
+        margin-left: -0.5rem;
+        margin-right: -0.5rem;
+    }
+}
+
 .demo :focus-visible {
     outline: 2px solid var(--dm-fg);
     outline-offset: 2px;
@@ -456,12 +470,6 @@
     font-variant-numeric: tabular-nums;
 }
 
-@media (max-width: 520px) {
-    .dm-plot .axis-label {
-        font-size: 15px;
-    }
-}
-
 /* Controles */
 .dm-controls {
     display: flex;
@@ -870,6 +878,104 @@
     margin: 0;
     font-size: 11.5px;
     line-height: 1.55;
+}
+
+/* Ajustes para telas largas — a demo aproveita a área disponível */
+@media (min-width: 1024px) {
+    .demo__bar {
+        padding: 0.7rem 1.15rem;
+    }
+
+    .demo__body {
+        padding: 1.25rem 1.35rem;
+    }
+
+    .demo__note {
+        padding: 0.6rem 1.15rem;
+        font-size: 9.5px;
+    }
+
+    .dm-kpi {
+        padding: 0.9rem 1rem;
+    }
+
+    .dm-kpi__label {
+        font-size: 9.5px;
+    }
+
+    .dm-kpi__value {
+        font-size: 1.5rem;
+    }
+
+    .dm-kpi__sub {
+        font-size: 10px;
+    }
+
+    .dm-chart__plot {
+        height: 150px;
+    }
+
+    .dm-chart__axis span {
+        font-size: 9px;
+    }
+
+    .dm-split {
+        gap: 3rem;
+    }
+
+    .dm-rank li {
+        font-size: 12px;
+    }
+
+    .dm-hero {
+        grid-template-columns: 1.5fr 1fr;
+    }
+
+    .dm-hero__value {
+        font-size: 2.4rem;
+    }
+
+    .dm-hero__side b {
+        font-size: 1.05rem;
+    }
+
+    .dm-log {
+        height: 150px;
+        font-size: 10.5px;
+    }
+
+    .dm-step {
+        padding: 0.85rem 0.95rem 0.95rem;
+    }
+
+    .dm-step__name {
+        font-size: 13px;
+    }
+
+    .dm-step__meta {
+        font-size: 10px;
+    }
+
+    .dm-cross {
+        grid-template-columns: 0.68fr 1.32fr;
+        gap: 3rem;
+    }
+
+    .dm-cross__meta {
+        max-width: 34ch;
+    }
+
+    .dm-rule__name {
+        font-size: 12.5px;
+    }
+
+    .dm-rule__lift {
+        font-size: 10px;
+    }
+
+    .dm-insight p {
+        font-size: 12.5px;
+    }
 }
 
 /* Utilitário */

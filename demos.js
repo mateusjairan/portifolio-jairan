@@ -340,12 +340,6 @@
 
         const NS = 'http://www.w3.org/2000/svg';
         const Y_MAX = 80000;
-        const W = 640;
-        const H = 250;
-        const L = 52;
-        const R = 14;
-        const T = 18;
-        const B = 34;
 
         const svgNode = (tag, attrs, className) => {
             const node = document.createElementNS(NS, tag);
@@ -361,6 +355,15 @@
         function draw(index, forecast, band) {
             if (!plotEl) return;
             plotEl.textContent = '';
+
+            // O gráfico mede a largura disponível: assim ocupa a tela no desktop
+            // e continua legível no mobile, sem esticar os rótulos.
+            const W = Math.max(320, Math.round(plotEl.clientWidth || 640));
+            const H = W < 520 ? 225 : 260;
+            const L = 54;
+            const R = 18;
+            const T = 20;
+            const B = 34;
 
             const x = (idx) => L + (idx / (HOURS.length - 1)) * (W - L - R);
             const y = (value) => T + (1 - clamp(value, 0, Y_MAX) / Y_MAX) * (H - T - B);
@@ -480,6 +483,16 @@
         }
 
         goTo(index);
+
+        // Redesenha quando a largura disponível muda (ex.: rotação no celular)
+        if (plotEl && 'ResizeObserver' in window) {
+            let raf = 0;
+            const resizeObserver = new ResizeObserver(() => {
+                if (raf) cancelAnimationFrame(raf);
+                raf = requestAnimationFrame(() => render(index));
+            });
+            resizeObserver.observe(plotEl);
+        }
 
         observe(root, {
             start() { },
